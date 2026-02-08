@@ -7,15 +7,6 @@ This project is a **Smart Attendance System** that uses **Face Recognition** to 
 The system captures face images, trains a face recognition model, recognizes faces through a live camera feed, and stores attendance records in a CSV (Excel‑style) file.
 
 ---
-
-## 👥 Team Details
-
-* **Team Size:** 2 Members
-* **Member 1:** Face Recognition, Camera Integration, Attendance Logic
-* **Member 2:** Dataset Management, Training, Report Viewing
-
----
-
 ## 🛠️ Technologies Used
 
 * **Programming Language:** Python 3.11
